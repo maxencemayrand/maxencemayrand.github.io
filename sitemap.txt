@@ -9,6 +9,8 @@ https://maxencemayrand.github.io/documents/nahm-lectures.pdf
 https://maxencemayrand.github.io/documents/cv.pdf
 https://maxencemayrand.github.io/documents/reduction-notes.pdf
 https://maxencemayrand.github.io/teaching/sherbrooke/analyse.pdf
+https://maxencemayrand.github.io/teaching/sherbrooke/mat346-A26-plan.pdf
+https://maxencemayrand.github.io/teaching/sherbrooke/mat603-A26-plan.pdf
 https://maxencemayrand.github.io/teaching/sherbrooke/mat528-H26-plan.pdf
 https://maxencemayrand.github.io/teaching/sherbrooke/mat129-H26-plan.pdf
 https://maxencemayrand.github.io/teaching/sherbrooke/mat458-A25-plan.pdf
