@@ -202,6 +202,11 @@ hr {
     padding:15px;
   }
 
+  div.u, div.j, div.y {
+    display:block;
+    width:auto;
+  }
+
   header ul {
     width:99%;
   }
