@@ -202,36 +202,69 @@ ol.talks > li > em:first-child {
   color:#666;
 }
 
-/* Abstract toggles. */
-.abstract {
-  padding-top:.25em;
-  padding-left:1em;
+/* Abstract toggles: built-in <details>, no JavaScript. */
+details.abstract {
+  margin:2px 0 0 20px;
+}
+
+details.abstract summary {
+  display:inline-block;
+  cursor:pointer;
+  list-style:none;
+  color:#777;
+  font-size:14px;
+  letter-spacing:0.2px;
+  user-select:none;
+}
+
+details.abstract summary::-webkit-details-marker {
   display:none;
 }
 
-.joint-with {
-  margin-left:15px;
-}
-
-.joint-with a {
-  margin-left:0;
-  color:#666;
-}
-
-.joint-with a:hover {
-  color:#333;
-  text-decoration:none;
-}
-
-.joint-with a::before {
+details.abstract summary::before {
+  content:"";
   display:inline-block;
-  content:'▸';
-  margin:0 3px;
-  transition:transform 250ms ease-in-out;
+  width:0;
+  height:0;
+  margin:0 7px 1px 1px;
+  border-style:solid;
+  border-width:4px 0 4px 6px;
+  border-color:transparent transparent transparent currentColor;
+  transition:transform 150ms ease-out;
 }
 
-.joint-with a.active::before {
+details.abstract[open] summary::before {
   transform:rotate(90deg);
+}
+
+details.abstract summary:hover {
+  color:#2e8ab8;
+}
+
+details.abstract summary:focus-visible {
+  outline:2px solid #2e8ab8;
+  outline-offset:2px;
+  border-radius:2px;
+}
+
+/* The open abstract: smaller grey text with a thin line on its left,
+   continuous across paragraphs. */
+details.abstract > p {
+  margin:0 0 0 2px;
+  padding:0 0 10px 14px;
+  border-left:2px solid #e3e3e3;
+  color:#555;
+  font-size:15px;
+  line-height:1.6;
+}
+
+details.abstract > summary + p {
+  margin-top:8px;
+}
+
+details.abstract > p:last-child {
+  padding-bottom:0;
+  margin-bottom:16px;
 }
 
 /* CV summary columns. */
