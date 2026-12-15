@@ -71,11 +71,11 @@ section p a:hover {
 /* Header: a large centered name, the position, then the menu. */
 header {
   text-align:center;
-  margin-bottom:40px;
+  margin-bottom:48px;
 }
 
 header h1 {
-  margin:0 0 6px;
+  margin:0 0 10px;
   font-size:42px;
   letter-spacing:0.3px;
 }
@@ -95,6 +95,24 @@ header p {
   color:#666;
 }
 
+/* A thin grey line under the position, separating it from the menu
+   (kept distinct from the blue underline of the current menu item). */
+header .position {
+  position:relative;
+  padding-bottom:20px;
+}
+
+header .position::after {
+  content:"";
+  position:absolute;
+  left:50%;
+  bottom:0;
+  width:120px;
+  height:1px;
+  margin-left:-60px;
+  background:#d5d5d5;
+}
+
 /* "Assistant Professor · Department of Mathematics · Université de Sherbrooke":
    each part stays whole, and the dots are drawn by CSS. */
 .position span {
@@ -108,23 +126,45 @@ header p {
   font-weight:700;
 }
 
+/* Menu in small, letter-spaced capitals, so it reads as navigation
+   rather than as a content heading. */
 nav {
-  margin-top:20px;
+  margin-top:22px;
   display:flex;
   justify-content:center;
   flex-wrap:wrap;
-  gap:6px 28px;
-  font-size:17px;
+  gap:8px 30px;
+  font-size:14px;
   font-weight:700;
+  letter-spacing:2px;
+  text-transform:uppercase;
 }
 
 nav a {
-  color:#393939;
+  color:#555;
 }
 
-/* The current page in the menu. */
+nav a:hover {
+  color:#2e8ab8;
+  text-decoration:none;
+}
+
+/* The current page in the menu: blue, with a thin line below
+   (so color is not the only cue). */
 nav a[aria-current="page"] {
   color:#2e8ab8;
+  position:relative;
+}
+
+nav a[aria-current="page"]::after {
+  content:"";
+  position:absolute;
+  left:0;
+  right:2px; /* skip the letter-spacing after the last letter */
+  bottom:-7px;
+  height:2px;
+  background:#2e8ab8;
+  opacity:0.7;
 }
 
 section {
@@ -311,9 +351,14 @@ div.y {
 }
 
 @media screen and (max-width: 480px) {
+  /* Six items: two even rows of three on phones. */
   nav {
-    gap:6px 14px;
-    font-size:16px;
+    max-width:220px;
+    margin-left:auto;
+    margin-right:auto;
+    gap:16px 16px;
+    font-size:12px;
+    letter-spacing:1px;
   }
 
   .portrait {
