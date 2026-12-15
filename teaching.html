@@ -3,10 +3,19 @@
   <head>
     <meta charset="utf-8">
     <title>Maxence Mayrand | Teaching</title>
-    <link rel="stylesheet" href="stylesheets/styles.css?v=21">
+    <link rel="stylesheet" href="stylesheets/styles.css?v=24">
     <meta name="viewport" content="width=device-width">
     <meta name="description" content="Courses taught by Maxence Mayrand at the Université de Sherbrooke and the University of Toronto.">
-    <link rel="icon" href="data:,">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Maxence Mayrand">
+    <meta property="og:title" content="Maxence Mayrand | Teaching">
+    <meta property="og:description" content="Courses taught by Maxence Mayrand at the Université de Sherbrooke and the University of Toronto.">
+    <meta property="og:url" content="https://maxencemayrand.github.io/teaching.html">
+    <meta property="og:image" content="https://maxencemayrand.github.io/maxencemayrand.jpg">
+    <meta property="og:image:alt" content="Photo of Maxence Mayrand">
+    <meta name="twitter:card" content="summary">
   </head>
 
   <body>
@@ -28,102 +37,231 @@
       <section>
         <h1>Teaching</h1>
 
+        <div class="view-switch" role="group" aria-label="Order of courses" hidden>
+          <button type="button" data-view="by-term" aria-pressed="true">By term</button>
+          <button type="button" data-view="by-course" aria-pressed="false">By course</button>
+        </div>
+
         <h3>Université de Sherbrooke</h3>
-        <ul lang="fr">
+        <ul class="courses by-term" lang="fr">
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT847" target="_blank">Variétés différentiables et groupes de Lie</a></b>
-            &mdash; MAT847 &mdash; Hiver 2027
+            <span class="term">Hiver 2027</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT847" target="_blank">Variétés différentiables et groupes de Lie</a></b> <span class="code">MAT847</span>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT346" target="_blank">Analyse II</a></b>
-	    &mdash; MAT346 &mdash; Automne 2026 &mdash;
-	    <a href="./teaching/sherbrooke/mat346-A26-plan.pdf">Plan de cours</a> &mdash; <a href="./teaching/sherbrooke/analyse.pdf">Notes de cours</a>
+            <span class="term">Automne 2026</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT346" target="_blank">Analyse II</a></b> <span class="code">MAT346</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat346-A26-plan.pdf">Plan de cours</a> &middot; <a href="./teaching/sherbrooke/analyse.pdf">Notes de cours</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT603" target="_blank">Géométrie différentielle</a></b>
-	    &mdash; MAT603 &mdash; Automne 2026 &mdash;
-	    <a href="./teaching/sherbrooke/mat603-A26-plan.pdf">Plan de cours</a>
+            <span class="term">Automne 2026</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT603" target="_blank">Géométrie différentielle</a></b> <span class="code">MAT603</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat603-A26-plan.pdf">Plan de cours</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT528" target="_blank">Équations différentielles</a></b>
-            &mdash; MAT528 &mdash; Hiver 2026 &mdash;
-	    <a href="./teaching/sherbrooke/mat528-H26-plan.pdf">Plan de cours</a>
+            <span class="term">Hiver 2026</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT528" target="_blank">Équations différentielles</a></b> <span class="code">MAT528</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat528-H26-plan.pdf">Plan de cours</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT129" target="_blank">Analyse I</a></b>
-            &mdash; MAT129 &mdash; Hiver 2026 &mdash;
-	    <a href="./teaching/sherbrooke/mat129-H26-plan.pdf">Plan de cours</a> &mdash; <a href="./teaching/sherbrooke/analyse.pdf">Notes de cours</a>
+            <span class="term">Hiver 2026</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT129" target="_blank">Analyse I</a></b> <span class="code">MAT129</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat129-H26-plan.pdf">Plan de cours</a> &middot; <a href="./teaching/sherbrooke/analyse.pdf">Notes de cours</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT458" target="_blank">Théorie quantique</a></b>
-            &mdash; MAT458 &mdash; Automne 2025 &mdash;
-	    <a href="./teaching/sherbrooke/mat458-A25-plan.pdf">Plan de cours</a>
+            <span class="term">Automne 2025</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT458" target="_blank">Théorie quantique</a></b> <span class="code">MAT458</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat458-A25-plan.pdf">Plan de cours</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT458" target="_blank">Théorie quantique</a></b>
-            &mdash; MAT458 &mdash; Automne 2024 &mdash;
-	    <a href="./teaching/sherbrooke/mat458-A24-plan.pdf">Plan de cours</a>
+            <span class="term">Automne 2024</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT458" target="_blank">Théorie quantique</a></b> <span class="code">MAT458</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat458-A24-plan.pdf">Plan de cours</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT346" target="_blank">Analyse II</a></b>
-            &mdash; MAT346 &mdash; Automne 2024 &mdash;
-	    <a href="./teaching/sherbrooke/mat346-A24-plan.pdf">Plan de cours</a> &mdash; <a href="./teaching/sherbrooke/analyse.pdf">Notes de cours</a>
+            <span class="term">Automne 2024</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT346" target="_blank">Analyse II</a></b> <span class="code">MAT346</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat346-A24-plan.pdf">Plan de cours</a> &middot; <a href="./teaching/sherbrooke/analyse.pdf">Notes de cours</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT129" target="_blank">Analyse I</a></b>
-            &mdash; MAT129 &mdash; Hiver 2024 &mdash;
-	    <a href="./teaching/sherbrooke/mat129-H24-plan.pdf">Plan de cours</a> &mdash; <a href="./teaching/sherbrooke/analyse.pdf">Notes de cours</a>
+            <span class="term">Hiver 2024</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT129" target="_blank">Analyse I</a></b> <span class="code">MAT129</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat129-H24-plan.pdf">Plan de cours</a> &middot; <a href="./teaching/sherbrooke/analyse.pdf">Notes de cours</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT189" target="_blank">Analyse réelle</a></b>
-            &mdash; MAT189 &mdash; Hiver 2024 &mdash;
-	    <a href="./teaching/sherbrooke/mat189-H24-plan.pdf">Plan de cours</a> &mdash; <a href="./teaching/sherbrooke/mat189-H24-notes.pdf">Notes de cours</a>
+            <span class="term">Hiver 2024</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT189" target="_blank">Analyse réelle</a></b> <span class="code">MAT189</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat189-H24-plan.pdf">Plan de cours</a> &middot; <a href="./teaching/sherbrooke/mat189-H24-notes.pdf">Notes de cours</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/ecoles-de-pointe/fr/mathematiques/2023-fibres-connexions" target="_blank">École d'été sur les fibrés et leurs connexions</a></b>
-            &mdash; Été 2023 &mdash;
-	    <a href="./teaching/sherbrooke/connexions.pdf">Notes de cours sur les connexions et fibrés plats</a>
-	    &mdash;
-	    <a href="./teaching/sherbrooke/hopf.pdf">Notes de cours sur le fibré de Hopf</a>
+            <span class="term">Été 2023</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/ecoles-de-pointe/fr/mathematiques/2023-fibres-connexions" target="_blank">École d'été sur les fibrés et leurs connexions</a></b>
+              <div class="links"><a href="./teaching/sherbrooke/connexions.pdf">Notes de cours sur les connexions et fibrés plats</a> &middot; <a href="./teaching/sherbrooke/hopf.pdf">Notes de cours sur le fibré de Hopf</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT603" target="_blank">Géométrie différentielle</a></b>
-            &mdash; MAT603 &mdash; Automne 2023 &mdash;
-	    <a href="./teaching/sherbrooke/mat603-A23-plan.pdf">Plan de cours</a>
+            <span class="term">Automne 2023</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT603" target="_blank">Géométrie différentielle</a></b> <span class="code">MAT603</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat603-A23-plan.pdf">Plan de cours</a></div>
+            </div>
           </li>
           <li>
-            <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT528" target="_blank">Équations différentielles</a></b>
-            &mdash; MAT528 &mdash; Hiver 2023 &mdash;
-	    <a href="./teaching/sherbrooke/mat528-H23-plan.pdf">Plan de cours</a>
+            <span class="term">Hiver 2023</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT528" target="_blank">Équations différentielles</a></b> <span class="code">MAT528</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat528-H23-plan.pdf">Plan de cours</a></div>
+            </div>
           </li>
           <li>
-	    <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT189" target="_blank">Analyse réelle</a></b>
-            &mdash; MAT189 &mdash; Hiver 2023 &mdash;
-	    <a href="./teaching/sherbrooke/mat189-H23-plan.pdf">Plan de cours</a> &mdash; <a href="./teaching/sherbrooke/mat189-H23-notes.pdf">Notes de cours</a>
+            <span class="term">Hiver 2023</span>
+            <div class="course">
+              <b><a href="https://www.usherbrooke.ca/admission/fiches-cours/MAT189" target="_blank">Analyse réelle</a></b> <span class="code">MAT189</span>
+              <div class="links"><a href="./teaching/sherbrooke/mat189-H23-plan.pdf">Plan de cours</a> &middot; <a href="./teaching/sherbrooke/mat189-H23-notes.pdf">Notes de cours</a></div>
+            </div>
           </li>
         </ul>
 
         <h3>University of Toronto</h3>
-        <ul>
+        <ul class="courses by-term">
           <li>
-            <b><a href="./teaching/toronto/mat334/index.html">Complex Variables</a></b>
-            &mdash; MAT334 &mdash; Winter 2022<br>
+            <span class="term">Winter 2022</span>
+            <div class="course">
+              <b><a href="./teaching/toronto/mat334/index.html">Complex Variables</a></b> <span class="code">MAT334</span>
+            </div>
           </li>
           <li>
-            <b><a href="./teaching/toronto/mat344-fall-2021/index.html">Introduction to Combinatorics</a></b>
-            &mdash; MAT344 &mdash; Fall 2021<br>
+            <span class="term">Fall 2021</span>
+            <div class="course">
+              <b><a href="./teaching/toronto/mat344-fall-2021/index.html">Introduction to Combinatorics</a></b> <span class="code">MAT344</span>
+            </div>
           </li>
           <li>
-            <b><a href="./teaching/toronto/mat344/index.html">Introduction to Combinatorics</a></b>
-            &mdash; MAT344 &mdash; Fall 2020<br>
+            <span class="term">Fall 2020</span>
+            <div class="course">
+              <b><a href="./teaching/toronto/mat344/index.html">Introduction to Combinatorics</a></b> <span class="code">MAT344</span>
+            </div>
           </li>
           <li>
-            <b><a href="./teaching/toronto/mat246/mat246.html">Concepts in Abstract Mathematics</a></b>
-            &mdash; MAT246 &mdash; Winter 2020<br>
+            <span class="term">Winter 2020</span>
+            <div class="course">
+              <b><a href="./teaching/toronto/mat246/mat246.html">Concepts in Abstract Mathematics</a></b> <span class="code">MAT246</span>
+            </div>
           </li>
         </ul>
 
       </section>
     </div>
+    <script>
+      // Teaching: the lists in the page are by term (most recent first).
+      // This builds the "by course" view from them (alphabetical, with every
+      // term of a course listed below it) and lets the switch toggle between
+      // the two. Without JavaScript, the by-term lists are shown as they are.
+      (function() {
+        var switcher = document.querySelector('.view-switch');
+        if (!switcher) return;
+
+        document.querySelectorAll('ul.by-term').forEach(function(list) {
+          var groups = [], byKey = {};
+          list.querySelectorAll(':scope > li').forEach(function(item) {
+            var link = item.querySelector('.course > b > a');
+            var code = item.querySelector('.code');
+            var key = code ? code.textContent : link.textContent;
+            var group = byKey[key];
+            if (!group) {
+              group = byKey[key] = {title: link.textContent, link: link, code: code, terms: []};
+              groups.push(group);
+            }
+            group.terms.push({term: item.querySelector('.term').textContent,
+                              href: link.getAttribute('href'),
+                              links: item.querySelector('.links')});
+          });
+          var lang = list.getAttribute('lang') || document.documentElement.lang;
+          groups.sort(function(a, b) {
+            return a.title.localeCompare(b.title, lang, {sensitivity: 'base'});
+          });
+
+          var out = document.createElement('ul');
+          out.className = 'courses by-course';
+          if (list.hasAttribute('lang')) out.setAttribute('lang', lang);
+          out.hidden = true;
+          groups.forEach(function(group) {
+            // If each term has its own page, link the term names instead of
+            // the course title.
+            var sameHref = group.terms.every(function(t) { return t.href === group.terms[0].href; });
+            var li = document.createElement('li');
+            var title = document.createElement('b');
+            if (sameHref) title.appendChild(group.link.cloneNode(true));
+            else title.textContent = group.title;
+            li.appendChild(title);
+            if (group.code) {
+              li.appendChild(document.createTextNode(' '));
+              li.appendChild(group.code.cloneNode(true));
+            }
+            var terms = document.createElement('ul');
+            terms.className = 'terms';
+            group.terms.forEach(function(t) {
+              var row = document.createElement('li');
+              if (sameHref) {
+                row.appendChild(document.createTextNode(t.term));
+              } else {
+                var a = group.link.cloneNode(false);
+                a.setAttribute('href', t.href);
+                a.textContent = t.term;
+                row.appendChild(a);
+              }
+              if (t.links) {
+                row.appendChild(document.createTextNode(' \u00b7 '));
+                Array.prototype.slice.call(t.links.childNodes).forEach(function(n) {
+                  row.appendChild(n.cloneNode(true));
+                });
+              }
+              terms.appendChild(row);
+            });
+            li.appendChild(terms);
+            out.appendChild(li);
+          });
+          list.parentNode.insertBefore(out, list.nextSibling);
+        });
+
+        var buttons = switcher.querySelectorAll('button');
+        function show(view) {
+          buttons.forEach(function(b) {
+            b.setAttribute('aria-pressed', String(b.dataset.view === view));
+          });
+          document.querySelectorAll('ul.by-term').forEach(function(l) { l.hidden = view !== 'by-term'; });
+          document.querySelectorAll('ul.by-course').forEach(function(l) { l.hidden = view !== 'by-course'; });
+          try { localStorage.setItem('teaching-view', view); } catch (e) {}
+        }
+        buttons.forEach(function(b) {
+          b.addEventListener('click', function() { show(b.dataset.view); });
+        });
+        var saved = null;
+        try { saved = localStorage.getItem('teaching-view'); } catch (e) {}
+        show(saved === 'by-course' ? 'by-course' : 'by-term');
+        switcher.hidden = false;
+      })();
+    </script>
   </body>
 </html>

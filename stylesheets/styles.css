@@ -307,6 +307,119 @@ details.abstract > p:last-child {
   margin-bottom:16px;
 }
 
+/* ---------- Teaching ---------- */
+
+[hidden] {
+  display:none !important;
+}
+
+/* Switch between "By term" and "By course". */
+section {
+  position:relative;
+}
+
+.view-switch {
+  position:absolute;
+  top:2px;
+  right:0;
+  display:flex;
+}
+
+.view-switch button {
+  font:inherit;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  color:#666;
+  background:#fff;
+  border:1px solid #d5d5d5;
+  padding:5px 12px;
+  cursor:pointer;
+}
+
+.view-switch button:first-child {
+  border-radius:4px 0 0 4px;
+}
+
+.view-switch button:last-child {
+  border-radius:0 4px 4px 0;
+  border-left:none;
+}
+
+.view-switch button:hover {
+  color:#2e8ab8;
+}
+
+.view-switch button[aria-pressed="true"] {
+  background:#2e8ab8;
+  border-color:#2e8ab8;
+  color:#fff;
+}
+
+.view-switch button:focus-visible {
+  outline:2px solid #2e8ab8;
+  outline-offset:2px;
+}
+
+.view-switch + h3 {
+  margin-top:0;
+}
+
+ul.courses {
+  list-style:none;
+  padding-left:0;
+}
+
+ul.courses .code {
+  color:#777;
+  font-size:15px;
+  margin-left:4px;
+}
+
+ul.courses .links {
+  font-size:15px;
+}
+
+/* By term: the term in a grey column on the left. */
+ul.by-term > li {
+  display:grid;
+  grid-template-columns:120px 1fr;
+  gap:0 18px;
+  margin:0;
+  padding:8px 0;
+  border-bottom:1px solid #f0f0f0;
+}
+
+ul.by-term .term {
+  color:#777;
+  font-size:15px;
+  padding-top:1px;
+}
+
+/* By course: the course, then each term with its links. */
+ul.by-course > li {
+  margin-bottom:14px;
+}
+
+ul.by-course ul.terms {
+  list-style:none;
+  margin:3px 0 0 20px;
+  padding:0;
+  color:#666;
+  font-size:15px;
+}
+
+ul.by-course ul.terms li {
+  margin:0 0 2px;
+}
+
+/* Small grey aside, e.g. "(PDF, updated May 2026)". */
+.note {
+  color:#777;
+  font-size:15px;
+}
+
 /* CV summary columns. */
 div.u {
   font-weight:700;
@@ -368,6 +481,17 @@ div.y {
   div.u, div.j, div.y {
     display:block;
     width:auto;
+  }
+
+  /* Teaching on phones: switch on its own line, term above the course. */
+  .view-switch {
+    position:static;
+    justify-content:center;
+    margin:0 0 20px;
+  }
+
+  ul.by-term > li {
+    grid-template-columns:1fr;
   }
 
   /* On phones the date goes under the title instead of beside it. */
