@@ -414,10 +414,9 @@ ul.by-course ul.terms li {
   margin:0 0 2px;
 }
 
-/* Small grey aside, e.g. "(PDF, updated May 2026)". */
-.note {
-  color:#777;
-  font-size:15px;
+/* Plain list (no bullets), text aligned with bulleted lists. */
+ul.plain {
+  list-style:none;
 }
 
 /* CV summary columns. */
@@ -429,7 +428,7 @@ div.u {
 
 div.j {
   display:inline-block;
-  width:190px;
+  width:220px;
 }
 
 div.y {
