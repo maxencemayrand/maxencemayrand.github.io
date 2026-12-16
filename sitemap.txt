@@ -8,6 +8,7 @@ https://maxencemayrand.github.io/documents/cms-mini-course.pdf
 https://maxencemayrand.github.io/documents/cms-slides.pdf
 https://maxencemayrand.github.io/documents/nahm-lectures.pdf
 https://maxencemayrand.github.io/documents/cv.pdf
+https://maxencemayrand.github.io/documents/cv-fr.pdf
 https://maxencemayrand.github.io/documents/reduction-notes.pdf
 https://maxencemayrand.github.io/teaching/sherbrooke/analyse.pdf
 https://maxencemayrand.github.io/teaching/sherbrooke/mat346-A26-plan.pdf
