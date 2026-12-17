@@ -371,13 +371,13 @@ ul.courses {
   padding-left:0;
 }
 
-ul.courses .code {
+ul.courses .code, ul.courses .venue {
   color:#777;
   font-size:15px;
 }
 
-/* A middle dot between the course name and its code. */
-ul.courses .code::before {
+/* A middle dot between the course name and its code (or venue). */
+ul.courses .code::before, ul.courses .venue::before {
   content:"\00B7";
   margin:0 6px 0 2px;
   color:#aaa;
@@ -387,8 +387,20 @@ ul.courses .links {
   font-size:15px;
 }
 
+/* By term: one line per row, the documents on the right. */
+ul.courses .course {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+}
+
+ul.courses .course .links {
+  margin-left:auto;
+  padding-left:20px;
+}
+
 /* By term: the term in a grey column on the left. */
-ul.by-term > li {
+ul.by-term > li, ul.dated > li {
   display:grid;
   grid-template-columns:120px 1fr;
   gap:0 18px;
@@ -397,7 +409,7 @@ ul.by-term > li {
   border-bottom:1px solid #f0f0f0;
 }
 
-ul.by-term .term {
+ul.by-term .term, ul.dated .term {
   color:#777;
   font-size:15px;
   padding-top:1px;
@@ -495,8 +507,17 @@ div.y {
     margin:0 0 20px;
   }
 
-  ul.by-term > li {
+  ul.by-term > li, ul.dated > li {
     grid-template-columns:1fr;
+  }
+
+  /* Back to plain text flow, so a long title wraps with its code. */
+  ul.courses .course {
+    display:block;
+  }
+
+  ul.courses .course .links {
+    padding-left:0;
   }
 
   /* On phones the date goes under the title instead of beside it. */
