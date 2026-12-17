@@ -374,7 +374,13 @@ ul.courses {
 ul.courses .code {
   color:#777;
   font-size:15px;
-  margin-left:4px;
+}
+
+/* A middle dot between the course name and its code. */
+ul.courses .code::before {
+  content:"\00B7";
+  margin:0 6px 0 2px;
+  color:#aaa;
 }
 
 ul.courses .links {
