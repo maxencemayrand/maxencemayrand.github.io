@@ -4,6 +4,12 @@ https://maxencemayrand.github.io/talks.html
 https://maxencemayrand.github.io/cv.html
 https://maxencemayrand.github.io/teaching.html
 https://maxencemayrand.github.io/students.html
+https://maxencemayrand.github.io/fr/index.html
+https://maxencemayrand.github.io/fr/research.html
+https://maxencemayrand.github.io/fr/talks.html
+https://maxencemayrand.github.io/fr/cv.html
+https://maxencemayrand.github.io/fr/teaching.html
+https://maxencemayrand.github.io/fr/students.html
 https://maxencemayrand.github.io/documents/cms-mini-course.pdf
 https://maxencemayrand.github.io/documents/cms-slides.pdf
 https://maxencemayrand.github.io/documents/nahm-lectures.pdf

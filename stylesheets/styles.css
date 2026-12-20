@@ -74,6 +74,39 @@ header {
   margin-bottom:48px;
 }
 
+/* Language switch (EN / FR) in the top right corner. */
+header {
+  position:relative;
+}
+
+.lang-switch {
+  position:absolute;
+  top:0;
+  right:0;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:1.5px;
+}
+
+.lang-switch a, .lang-switch span {
+  color:#999;
+}
+
+.lang-switch a:hover {
+  color:#2e8ab8;
+  text-decoration:none;
+}
+
+.lang-switch span[aria-current] {
+  color:#2e8ab8;
+}
+
+.lang-switch > * + *::before {
+  content:"/";
+  margin:0 0.5em 0 0.35em;
+  color:#ccc;
+}
+
 header h1 {
   margin:0 0 10px;
   font-size:42px;
@@ -471,6 +504,13 @@ div.y {
     word-wrap:break-word;
   }
 
+  /* On phones the switch sits on its own line, above the name. */
+  .lang-switch {
+    position:static;
+    text-align:right;
+    margin:-12px 0 12px;
+  }
+
   header {
     margin-bottom:28px;
   }
@@ -531,6 +571,10 @@ div.y {
 }
 
 @media print {
+  .lang-switch {
+    display:none;
+  }
+
   body {
     padding:0.4in;
     font-size:12pt;
